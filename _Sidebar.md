@@ -1,3 +1,3 @@
-- Home
-- Workbenches
-- Developer Guide
+- [Home](https://github.com/opendatahub-io/notebooks/wiki)
+- [Workbenches](https://github.com/opendatahub-io/notebooks/wiki/2.-Workbenches)
+- [Developer Guide](https://github.com/opendatahub-io/notebooks/wiki/3.-Developer-Guide)

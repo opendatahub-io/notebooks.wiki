@@ -1,3 +1,19 @@
+
+Workbench images are supported for a minimum of one year. Major updates to pre-configured notebook images occur approximately every six months. Therefore, two supported notebook images are typically available at any given time. If necessary, you can still access older notebook images from the registry, even if they are no longer supported. You can then add the older notebook images as custom notebook images to cater to the project’s specific requirements.
+
+Open Data Hub contains the following workbench images with different variations:
+
+| Workbenches          | ODH | RHODS | OS     | GPU | Runtimes |
+|----------------------|-----|-------|--------|-----|----------|
+| Jupyter Minimal      |  V  | V     | UBI8/9 | -   | -        |
+| CUDA                 | V   | V     | UBI8/9 | V   | -        |
+| Jupyter Data Science | V   | V     | UBI8/9 | -   | V        |
+| Jupyter Tensorflow   | V   | V     | UBI8/9 | V   | V        |
+| Jupyter PyTorch      | V   | V     | UBI8/9 | V   | V        |
+| Jupyter TrustyAI     | V   | V     | UBI9   | -   | -        |
+| Code Server          | V   | -     | C9S    | -   | -        |
+| R Studio             | V   | -     | C9S    | V   | -        |
+
 These notebooks are incorporated to be used in conjunction with Open Data Hub, specifically utilizing the ODH Notebook Controller as the launching platform.
 
 ### Jupyter Minimal

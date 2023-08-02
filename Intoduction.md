@@ -4,13 +4,13 @@ Workbench images are supported for a minimum of one year. Major updates to pre-c
 
 Open Data Hub contains the following workbench images with different variations:
 
-| Workbenches          | ODH                | RHODS              | OS     | GPU                | Runtimes           |
-|----------------------|--------------------|--------------------|--------|--------------------|--------------------|
-| Jupyter Minimal      | :heavy_check_mark: | :heavy_check_mark: | UBI8/9 | -                  | -                  |
-| CUDA                 | :heavy_check_mark: | :heavy_check_mark: | UBI8/9 | :heavy_check_mark: | -                  |
-| Jupyter Data Science | :heavy_check_mark: | :heavy_check_mark: | UBI8/9 | -                  | :heavy_check_mark: |
-| Jupyter Tensorflow   | :heavy_check_mark: | :heavy_check_mark: | UBI8/9 | :heavy_check_mark: | :heavy_check_mark: |
-| Jupyter PyTorch      | :heavy_check_mark: | :heavy_check_mark: | UBI8/9 | :heavy_check_mark: | :heavy_check_mark: |
-| Jupyter TrustyAI     | :heavy_check_mark: | :heavy_check_mark: | UBI9   | -                  | -                  |
-| Code Server          | :heavy_check_mark: | -                  | C9S    | -                  | -                  |
-| R Studio             | :heavy_check_mark: | -                  | C9S    | :heavy_check_mark: | -                  |
+| Workbenches          | ODH | RHODS | OS     | GPU | Runtimes |
+|----------------------|-----|-------|--------|-----|----------|
+| Jupyter Minimal      |  V  | V     | UBI8/9 | -   | -        |
+| CUDA                 | V   | V     | UBI8/9 | V   | -        |
+| Jupyter Data Science | V   | V     | UBI8/9 | -   | V        |
+| Jupyter Tensorflow   | V   | V     | UBI8/9 | V   | V        |
+| Jupyter PyTorch      | V   | V     | UBI8/9 | V   | V        |
+| Jupyter TrustyAI     | V   | V     | UBI9   | -   | -        |
+| Code Server          | V   | -     | C9S    | -   | -        |
+| R Studio             | V   | -     | C9S    | V   | -        |

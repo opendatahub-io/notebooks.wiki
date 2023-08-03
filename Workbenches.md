@@ -63,7 +63,7 @@ It provides a powerful integrated development environment specifically designed 
 
   
   
-[Previous Page](https://github.com/opendatahub-io/notebooks/wiki) | [Next Page](https://github.com/opendatahub-io/notebooks/wiki/3.-Developer-Guide)
+[Previous Page](https://github.com/opendatahub-io/notebooks/wiki) | [Next Page](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide)
   
 
 

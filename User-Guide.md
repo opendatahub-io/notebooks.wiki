@@ -42,5 +42,5 @@ Example lifecycle (not actual dates):
 2024-06-01 - release updated images - version 4 (v2024a). Versions 3 & 4 are supported and available for selection in the UI.  
 
 
-[Previous Page](https://github.com/opendatahub-io/notebooks/wiki/3.-Developer-Guide)
+[Previous Page](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide)
 

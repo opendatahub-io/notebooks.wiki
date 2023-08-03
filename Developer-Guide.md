@@ -72,4 +72,4 @@ This GitHub action is designed to be triggered on a weekly basis, specifically e
 This GitHub action works with the same logic as the above and is designed to be triggered on a weekly basis, specifically every Friday. It is also update the SHA digest of the images into the [CSV](https://gitlab.cee.redhat.com/data-hub/rhods-live-builder/-/blob/main/rhods-operator-live/bundle/template/manifests/clusterserviceversion.yml.j2#L725) file on the live-builder repo. 
   
   
-[Previous Page](https://github.com/opendatahub-io/notebooks/wiki/2.-Workbenches) | [Next Page](https://github.com/opendatahub-io/notebooks/wiki/User-Guide)
+[Previous Page](https://github.com/opendatahub-io/notebooks/wiki/Workbenches) | [Next Page](https://github.com/opendatahub-io/notebooks/wiki/User-Guide)

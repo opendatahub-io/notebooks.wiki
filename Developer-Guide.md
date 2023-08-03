@@ -7,7 +7,12 @@ These release branches follow a specific naming format: YYYYx, where "YYYY" repr
 ## Architecture
 The structure of the notebook's build chain is derived from the parent image. To better comprehend this concept, refer to the following graph.
 
-![image](https://github.com/opendatahub-io/notebooks/assets/42587738/e41bce92-2383-4694-9f20-48467cd8fa71)
+<p align="center">
+<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/9e5df03f-01f4-4bba-9792-3b56e9b5b912" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/9e5df03f-01f4-4bba-9792-3b56e9b5b912" width="820" height="520" />
+</p>
+
+
+
 
 Each notebook inherits the properties of its parent. For instance, the TrustyAI notebook inherits all the installed packages from the Standard Data Science notebook, which in turn inherits the characteristics from its parent, the Minimal notebook.
 

@@ -12,6 +12,7 @@
 - [Developer Guide](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide)
   - [Getting Started](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide#getting-started)
   - [Architecture](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide#architecture)
+  - [ImageStreams](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide#workbench-imagestreams)
   - [Continuous Integration](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide#continuous-integration)
   - [GitHub Actions](https://github.com/opendatahub-io/notebooks/wiki/Developer-Guide#github-actions)
 

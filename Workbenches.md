@@ -8,8 +8,8 @@ Open Data Hub contains the following workbench images with different variations:
 | Jupyter Minimal      |  V  | V     | UBI8/9 | -   | -        |
 | CUDA                 | V   | V     | UBI8/9 | V   | -        |
 | Jupyter Data Science | V   | V     | UBI8/9 | -   | V        |
-| Jupyter Tensorflow   | V   | V     | UBI8/9 | V   | V        |
-| Jupyter PyTorch      | V   | V     | UBI8/9 | V   | V        |
+| Jupyter Tensorflow   | V   | V     | UBI9   | V   | V        |
+| Jupyter PyTorch      | V   | V     | UBI9   | V   | V        |
 | Jupyter TrustyAI     | V   | V     | UBI9   | -   | -        |
 | Code Server          | V   | -     | C9S    | -   | -        |
 | R Studio             | V   | -     | C9S    | V   | -        |

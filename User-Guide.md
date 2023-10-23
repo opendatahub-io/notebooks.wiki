@@ -6,7 +6,7 @@ There are two options for launching a workbench image: either through the Enable
 In the ODH dashboard, you can navigate to Applications -> Enabled -> Launch Application from the Jupyter tile. The notebook server spawner page displays a list of available container images you can run as a single user."
 
 <p align="center">
-<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/8ff97ee4-4c47-4b87-b476-fe5adec4462d" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/8ff97ee4-4c47-4b87-b476-fe5adec4462d" width="700" height="880" />
+<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/8ff97ee4-4c47-4b87-b476-fe5adec4462d" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/8ff97ee4-4c47-4b87-b476-fe5adec4462d" width="700" height="920" />
 </p>
 
 
@@ -15,7 +15,7 @@ In the ODH dashboard, you can navigate to Applications -> Enabled -> Launch Appl
 A user can navigate to the Data Science Project menu and create a project like the following:
 
 <p align="center">
-<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" width="950" height="880" />
+<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" width="950" height="820" />
 </p>
 
 ## Updates

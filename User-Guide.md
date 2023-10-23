@@ -15,7 +15,7 @@ In the ODH dashboard, you can navigate to Applications -> Enabled -> Launch Appl
 A user can navigate to the Data Science Project menu and create a project like the following:
 
 <p align="center">
-<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" width="950" height="920" />
+<img src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" data-canonical-src="https://github.com/opendatahub-io/notebooks/assets/42587738/487b99b0-01a4-4fb6-8f68-17b558c3808f" width="950" height="880" />
 </p>
 
 ## Updates

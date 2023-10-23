@@ -16,6 +16,8 @@ Open Data Hub contains the following workbench images with different variations:
 
 These notebooks are incorporated to be used in conjunction with Open Data Hub, specifically utilizing the ODH Notebook Controller as the launching platform.
 
+All the notebooks are available on the[ Quay.io registry](https://quay.io/repository/opendatahub/workbench-images?tab=tags&tag=latest); please filter the results by using the tag "2023b" for the latest release and 2023a for the n-1.
+
 ## Jupyter Minimal
 
 If you do not require advanced machine learning features or additional resources for compute-intensive data science work, you can use the Minimal Python image to develop your models.

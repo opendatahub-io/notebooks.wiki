@@ -62,7 +62,7 @@ spec:
 
 ### **ImageStream definitions for the supported out-of-the-box images in ODH**  
 
-The ImageStream definitions of the out-of-the-box workbench images for ODH can be found [here](https://github.com/opendatahub-io/odh-manifests/tree/master/notebook-images).
+The ImageStream definitions of the out-of-the-box workbench images for ODH can be found [here](https://github.com/opendatahub-io/notebooks/tree/2023b/manifests).
 
 ### **Example ImageStream object definition**  
 

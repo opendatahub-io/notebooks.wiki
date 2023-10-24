@@ -5,8 +5,9 @@ Open Data Hub contains the following workbench images with different variations:
 
 | Workbenches          | ODH | RHODS | OS     | GPU | Runtimes |
 |----------------------|-----|-------|--------|-----|----------|
-| Jupyter Minimal      |  V  | V     | UBI8/9 | -   | V        |
+| Jupyter Minimal      | V   | V     | UBI8/9 | -   | V        |
 | CUDA                 | V   | V     | UBI8/9 | V   | -        |
+| HabanaAI             | V   | -     | UBI8   | V   | -        |
 | Jupyter Data Science | V   | V     | UBI8/9 | -   | V        |
 | Jupyter Tensorflow   | V   | V     | UBI9   | V   | V        |
 | Jupyter PyTorch      | V   | V     | UBI9   | V   | V        |
@@ -30,6 +31,12 @@ If you do not require advanced machine learning features or additional resources
 If you are working with compute-intensive data science models that require GPU support, use the Compute Unified Device Architecture (CUDA) notebook image to gain access to the NVIDIA CUDA Toolkit. You can optimize your work using GPU-accelerated libraries and optimization tools using this toolkit.
 
 [2023b Packages](https://github.com/opendatahub-io/notebooks/blob/2023b/jupyter/minimal/ubi9-python-3.9/Pipfile) || [2023a Packages](https://github.com/opendatahub-io/notebooks/blob/main/jupyter/minimal/ubi9-python-3.9/Pipfile) 
+
+## HabanaAI 
+
+The HabanaAI notebook image optimizes high-performance deep learning (DL) with Habana Gaudi devices. Habana Gaudi devices accelerate DL training workloads and maximize training throughput and efficiency.
+
+[2023b Packages](https://github.com/opendatahub-io/notebooks/blob/main/habana/1.11.0/ubi8-python-3.8/Pipfile) || [2023a Packages](https://github.com/opendatahub-io/notebooks/blob/main/habana/1.10.0/ubi8-python-3.8/Pipfile) 
 
 ## Jupyter Data Science
 

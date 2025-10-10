@@ -2,7 +2,6 @@
 - [Workbenches](https://github.com/opendatahub-io/notebooks/wiki/Workbenches)
   - [Jupyter Minimal](https://github.com/opendatahub-io/notebooks/wiki/Workbenches#jupyter-minimal)
   - [CUDA](https://github.com/opendatahub-io/notebooks/wiki/Workbenches#cuda)
-  - [HabanaAI](https://github.com/opendatahub-io/notebooks/wiki/Workbenches#habanaai)
   - [Jupyter Data Science](https://github.com/opendatahub-io/notebooks/wiki/Workbenches#jupyter-data-science)
   - [Jupyter Tensorflow](https://github.com/opendatahub-io/notebooks/wiki/Workbenches#jupyter-tensorflow)
   - [Jupyter Pytorch](https://github.com/opendatahub-io/notebooks/wiki/Workbenches#jupyter-pytorch)
